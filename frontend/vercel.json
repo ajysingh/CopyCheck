@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://copycheck-bvcn.onrender.com/api/:path*"
+    }
+  ]
+}
